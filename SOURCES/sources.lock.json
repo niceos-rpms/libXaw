@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libXaw-1.0.16.tar.xz",
+      "gost12": "f4fc580f8d9cdfe6b05d311c429e6881af35568f095a7918854f3e7ea0a55c5f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libXaw-1.0.16.tar.xz",
+      "remote_url": "https://www.x.org/pub/individual/lib/libXaw-1.0.16.tar.xz",
+      "sha256": "731d572b54c708f81e197a6afa8016918e2e06dfd3025e066ca642a5b8c39c8f",
+      "size": 602848,
+      "token": "https://www.x.org/pub/individual/lib/libXaw-1.0.16.tar.xz",
+      "wanted": "libXaw-1.0.16.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libXaw",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.0.16-1",
+    "name": "libXaw",
+    "release": "1",
+    "version": "1.0.16"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libXaw.spec",
+    "gost12": "6475efa967fb045979a6766c6703a2da67736cc072990fef67a8dd124c49dc39",
+    "preprocessed_sha256": "e97bc880abe67976cdd39125663c9c155f53c4b13e71b95e90bb396f67e83f5e",
+    "sha256": "023d2e982d7e1c2975631fe1623f6204e77fdbb793d66952bade281545283e9f"
+  }
+}

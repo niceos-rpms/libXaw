@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.x.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT-open-group AND X11 AND HPND AND HPND-sell-variant AND SMLNJ AND NTP"
+          }
+        }
+      ],
+      "name": "libXaw",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libXaw"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.16-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "023d2e982d7e1c2975631fe1623f6204e77fdbb793d66952bade281545283e9f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "47e561ffab90bb57289cdfa0d62d20b6353b6394f57282bd29683ac8fba6864f"
+        }
+      ],
+      "purl": "pkg:rpm/libXaw@1.0.16-1",
+      "type": "library",
+      "version": "1.0.16-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "731d572b54c708f81e197a6afa8016918e2e06dfd3025e066ca642a5b8c39c8f"
+        }
+      ],
+      "name": "libXaw-1.0.16.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.x.org/pub/individual/lib/libXaw-1.0.16.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libXaw-1.0.16.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.x.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT-open-group AND X11 AND HPND AND HPND-sell-variant AND SMLNJ AND NTP"
+          }
+        }
+      ],
+      "name": "libXaw",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libXaw"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.16-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "023d2e982d7e1c2975631fe1623f6204e77fdbb793d66952bade281545283e9f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "47e561ffab90bb57289cdfa0d62d20b6353b6394f57282bd29683ac8fba6864f"
+        }
+      ],
+      "purl": "pkg:rpm/libXaw@1.0.16-1",
+      "type": "library",
+      "version": "1.0.16-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
